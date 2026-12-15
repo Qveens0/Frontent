@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DeskCraft is een webshop met computers en accessoires voor je werk- of gameplek.">
+  <title>DeskCraft</title>
+  <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous">
+</head>
+<body class="container d-flex min-vh-100 flex-column gap-3 bg-light py-3">
+  <header id="bovenaan" class="rounded-3 bg-primary-subtle p-3">
+    <h1 class="h2">DeskCraft</h1>
+    <p class="mb-0">Alles voor je werk- of gameplek</p>
+  </header>
+
+  <nav class="d-flex flex-wrap gap-3 rounded-3 bg-secondary-subtle p-3" aria-label="Hoofdnavigatie">
+    <a href="#welkom">Welkom</a>
+    <a href="#categorieen">Categorieën</a>
+    <a href="#producten">Producten</a>
+  </nav>
+
+  <section id="welkom" class="rounded-3 bg-danger-subtle p-3 p-md-4" aria-labelledby="welkom-titel">
+    <h2 id="welkom-titel">Welkom op mijn website!</h2>
+    <p>Bedankt voor je bezoek! DeskCraft is een webshop voor iedereen die een fijne werk- of gameplek wil inrichten.</p>
+    <p>We verkopen computers, monitoren, muizen, toetsenborden, controllers, microfoons en headsets. Kijk gerust rond!</p>
+    <a class="btn btn-dark" href="#producten">Bekijk de producten</a>
+  </section>
+
+  <main class="row g-3 align-items-start">
+    <aside id="categorieen" class="col-12 col-lg-3" aria-labelledby="categorieen-titel">
+      <div class="rounded-3 bg-secondary-subtle p-3">
+        <h2 id="categorieen-titel" class="h4">Categorieën</h2>
+        <ul class="mb-0 ps-3">
+          <li><a href="#computers">Computers</a></li>
+          <li><a href="#monitoren">Monitoren</a></li>
+          <li><a href="#muizen">Muizen</a></li>
+          <li><a href="#toetsenborden">Toetsenborden</a></li>
+          <li><a href="#controllers">Controllers</a></li>
+          <li><a href="#microfoons">Microfoons</a></li>
+          <li><a href="#headsets">Headsets</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <section id="producten" class="col-12 col-lg-9" aria-labelledby="producten-titel">
+      <div class="rounded-3 bg-white p-3">
+        <h2 id="producten-titel" class="h4 mb-3">Alle producten</h2>
+
+        <div class="d-none d-md-block mb-3">
+          <label for="columnSelect" class="form-label">Aantal productkolommen</label>
+          <select id="columnSelect" class="form-select w-auto">
+            <option value="2" selected>2 kolommen</option>
+            <option value="3">3 kolommen</option>
+            <option value="4">4 kolommen</option>
+          </select>
+        </div>
+
+        <div id="productGrid" class="row row-cols-1 row-cols-md-2 g-3 mt-0">
+          <article id="computers" class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">NEXTREMEGAMER X EDT</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/1.webp" alt="Zwarte NEXTREMEGAMER X gaming-pc met RGB-verlichting">
+              </div>
+              <p>AMD Ryzen 7 9700X, 32 GB RAM, 2 TB opslag en Radeon RX 9070 XT.</p>
+              <p class="fw-bold mt-auto mb-0">€ 2699,00</p>
+            </div>
+          </article>
+
+          <article class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">EXTREMEGAMER X MINI EDT</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/2.webp" alt="Witte EXTREMEGAMER X MINI gaming-pc">
+              </div>
+              <p>White LVL 2Le met AMD Ryzen 7 5700X, 16 GB RAM, 500 GB opslag en GeForce RTX 5060 Ti.</p>
+              <p class="fw-bold mt-auto mb-0">€ 1429,00</p>
+            </div>
+          </article>
+
+          <article id="monitoren" class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">ASUS TUF Gaming VG34VQL3A</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/3.webp" alt="ASUS TUF Gaming-monitor van 34 inch">
+              </div>
+              <p>34 inch, ultrawide QHD (3440 × 1440), 180 Hz en 1 ms.</p>
+              <p class="fw-bold mt-auto mb-0">€ 329,00</p>
+            </div>
+          </article>
+
+          <article class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">ASUS ROG Strix XG27AQDMGR</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/4.webp" alt="ASUS ROG Strix OLED-gamingmonitor">
+              </div>
+              <p>26,5 inch, QHD, 240 Hz en 0,03 ms. WOLED met Adaptive Sync en draaibare voet.</p>
+              <p class="fw-bold mt-auto mb-0">€ 499,00</p>
+            </div>
+          </article>
+
+          <article id="muizen" class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">Logitech G PRO X2 SUPERSTRIKE</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/5.webp" alt="Grafietkleurige Logitech G PRO X2 SUPERSTRIKE-gamingmuis">
+              </div>
+              <p>Draadloze LIGHTSPEED-gamingmuis in grafiet.</p>
+              <p class="fw-bold mt-auto mb-0">€ 149,00</p>
+            </div>
+          </article>
+
+          <article class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">Logitech G PRO X3 SUPERSTRIKE</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/6.webp" alt="Zwarte Logitech G PRO X3 SUPERSTRIKE-gamingmuis">
+              </div>
+              <p>Draadloze gamingmuis in Midnight Black.</p>
+              <p class="fw-bold mt-auto mb-0">€ 189,99</p>
+            </div>
+          </article>
+
+          <article id="toetsenborden" class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">Logitech G515 LIGHTSPEED TKL</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/logitech-g515.png" alt="Wit mechanisch Logitech G515-toetsenbord" loading="lazy">
+              </div>
+              <p>Wit, draadloos mechanisch gamingtoetsenbord zonder numeriek toetsenblok.</p>
+              <p class="fw-bold mt-auto mb-0">€ 119,00</p>
+            </div>
+          </article>
+
+          <article class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">Logitech G915 X LIGHTSPEED</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/logitech-g915-x.png" alt="Zwart Logitech G915 X-toetsenbord" loading="lazy">
+              </div>
+              <p>Draadloos mechanisch gamingtoetsenbord met numeriek toetsenblok.</p>
+              <p class="fw-bold mt-auto mb-0">€ 159,00</p>
+            </div>
+          </article>
+
+          <article id="controllers" class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">Sony DualSense</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/sony-dualsense.png" alt="Witte Sony DualSense-controller" loading="lazy">
+              </div>
+              <p>Witte draadloze controller voor PlayStation 5.</p>
+              <p class="fw-bold mt-auto mb-0">€ 79,99</p>
+            </div>
+          </article>
+
+          <article id="microfoons" class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">Logitech G Yeti 2</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/logitech-yeti-2.png" alt="Logitech G Yeti 2-microfoon op een bureaustandaard" loading="lazy">
+              </div>
+              <p>USB-microfoon met bureaustandaard voor streaming.</p>
+              <p class="fw-bold mt-auto mb-0">€ 150,00</p>
+            </div>
+          </article>
+
+          <article id="headsets" class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">Logitech G733 LIGHTSPEED</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/logitech-g733.png" alt="Zwarte Logitech G733-headset met RGB-verlichting" loading="lazy">
+              </div>
+              <p>Zwarte draadloze gamingheadset met RGB-verlichting.</p>
+              <p class="fw-bold mt-auto mb-0">€ 89,99</p>
+            </div>
+          </article>
+
+          <article class="col">
+            <div class="d-flex h-100 flex-column rounded-3 bg-primary-subtle p-3 text-break">
+              <h3 class="h5 text-break">Logitech G522 LIGHTSPEED</h3>
+              <div class="ratio ratio-4x3 mb-3">
+                <img class="img-fluid object-fit-contain" src="img/logitech-g522.png" alt="Zwarte Logitech G522-headset met microfoon" loading="lazy">
+              </div>
+              <p>Zwarte draadloze gamingheadset met Bluetooth.</p>
+              <p class="fw-bold mt-auto mb-0">€ 129,99</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mt-auto d-flex flex-wrap justify-content-between align-items-center gap-2 rounded-3 text-bg-dark p-3">
+    <small>© DeskCraft</small>
+    <a class="link-light" href="#bovenaan">Terug naar boven</a>
+  </footer>
+
+  <script>
+    const columnSelect = document.getElementById("columnSelect");
+    const productGrid = document.getElementById("productGrid");
+
+    function updateProductColumns() {
+      const selectedColumns = columnSelect.value;
+      productGrid.classList.remove("row-cols-md-2", "row-cols-md-3", "row-cols-md-4");
+      productGrid.classList.add("row-cols-md-" + selectedColumns);
+    }
+
+    columnSelect.addEventListener("change", updateProductColumns);
+  </script>
+</body>
+</html>

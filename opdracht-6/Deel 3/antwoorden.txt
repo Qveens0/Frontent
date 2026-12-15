@@ -1,0 +1,7 @@
+1. getElementById("productGrid") zoekt in de pagina het HTML-element met id="productGrid". Zo kan ik in JavaScript de Bootstrap-klassen van de productgrid aanpassen.
+
+2. selectedColumns komt uit columnSelect.value. Dat is de waarde van de gekozen optie in het keuzemenu: "2", "3" of "4".
+
+3. De functie haalt eerst de oude row-cols-md-klassen weg, zodat er steeds maar één klasse voor het aantal kolommen vanaf md op de grid staat. Daarna voegt de functie de klasse van de nieuwe keuze toe.
+
+4. De klasse row-cols-1 zet de producten op mobiel in één kolom. Vanaf md bepaalt de row-cols-md-klasse hoeveel kolommen er zijn.
